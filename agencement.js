@@ -9,9 +9,9 @@ const $ = id => document.getElementById(id);
 
 const GROUPS = [
   ["Apprendre", [["modes", "Modes"], ["harm", "Harmonie"], ["grid", "Grilles"], ["exo", "Exercices"]]],
-  ["Ma musique", [["song", "Morceaux"], ["scores", "Partitions"], ["analyse", "Analyse"], ["playlist", "Playlist"]]]
+  ["Ma musique", [["texte", "📖 Texte"], ["song", "Morceaux"], ["scores", "Partitions"], ["analyse", "Analyse"], ["playlist", "Playlist"]]]
 ];
-const NO_TOP = ["scores", "analyse", "playlist"];                 // onglets où instrument / tonalité ne servent pas
+const NO_TOP = ["texte", "scores", "analyse", "playlist"];          // onglets où instrument / tonalité ne servent pas
 const FOLD = ["Transposer", "Envoyer / recevoir", "Google Drive", "Écrire le thème en texte"]; // cartes repliables de Morceaux
 const opened = new Set();                                          // cartes que l'utilisateur a ouvertes
 

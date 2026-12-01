@@ -138,3 +138,14 @@ l'analyse par photo (le fournisseur que tu choisis) et la sauvegarde Google Driv
 | `sauvegarde.js` | sauvegarde ZIP et Google Drive |
 | `manifest.webmanifest`, `sw.js`, `icons/` | installation et mode hors ligne |
 | `vercel.json` | en-têtes pour l'hébergement Vercel |
+
+
+## 📖 Texte → morceau (moteur readsic)
+
+L'onglet **Texte** analyse un texte phrase par phrase (mots-clés locaux, ou LLM avec ta propre clé : Mistral, OpenAI, OpenRouter…), en tire un storyboard musical (lieux, tension, phases, modulations, leitmotifs) et le convertit en morceau ouvert dans **Morceaux**.
+
+```bash
+npm install && npm start   # http://localhost:8080 ; npm test pour les tests
+```
+
+Structure ajoutée : `texte.js` (onglet), `readsic/` (moteur), `api/` + `server.mjs` + `providers.mjs` (analyse LLM côté serveur, optionnelle), `test/`. Voir le dépôt `music-studio` pour le détail des modes LLM.

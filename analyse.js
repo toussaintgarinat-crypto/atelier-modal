@@ -288,6 +288,7 @@ const PROV = {
   openai: { name: "OpenAI", base: "https://api.openai.com/v1", ph: "Clé OpenAI (sk-…)", ex: "gpt-4o-mini", vision: /gpt-4o|gpt-4\.1|gpt-5|chatgpt-4o|o4|vision/i },
   google: { name: "Google (Gemini)", base: "https://generativelanguage.googleapis.com/v1beta/openai", ph: "Clé Google AI Studio (AIza…)", ex: "gemini-2.5-flash", vision: /gemini/i, strip: /^models\// },
   opencode: { name: "OpenCode Go", base: "https://opencode.ai/zen/go/v1", ph: "Clé OpenCode Go", ex: "kimi-k2.5" },
+  mistral: { name: "Mistral", base: "https://api.mistral.ai/v1", ph: "Clé Mistral", ex: "pixtral-large-latest", vision: /pixtral/i },
   custom: { name: "Autre fournisseur", base: "", ph: "Clé de l’API", ex: "nom-du-modèle" }
 };
 const OS = Object.assign({ provider: "openrouter", keys: {}, models: {}, base: "" }, lsGet(K_OR) || {});

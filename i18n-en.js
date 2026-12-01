@@ -6,7 +6,7 @@ window.__EN = {
 "solfège & improvisation": "solfège & improvisation",
 "Piano": "Piano", "Guitare": "Guitar", "Duo": "Duo",
 "Do Ré Mi": "Do Re Mi", "C D E": "C D E", "Degrés": "Degrees",
-"Modes": "Modes", "Harmonie": "Harmony", "Grilles": "Grids", "Morceaux": "Songs",
+"Modes": "Modes", "Harmonie": "Harmony", "Grilles": "Grids", "Morceaux": "Songs", "📖 Texte": "📖 Text",
 "Partitions": "Scores", "Analyse": "Analysis", "Playlist": "Playlist", "Playlists": "Playlists",
 "Apprendre": "Learn", "Ma musique": "My music",
 "Comprendre pourquoi": "Understand why",
@@ -622,7 +622,7 @@ window.__EN_RE.unshift([/ · retiré/g, " · removed"], [/Volume : (.+)/g, "Volu
 Object.assign(window.__EN, {
 "Optionnel : sans clé, tape simplement les accords.": "Optional: without a key, just type the chords.",
 "Fournisseur": "Provider", "Autre fournisseur": "Other provider",
-"Clé OpenAI (sk-…)": "OpenAI key (sk-…)", "Clé Google AI Studio (AIza…)": "Google AI Studio key (AIza…)", "Clé OpenCode Go": "OpenCode Go key", "Clé de l’API": "API key",
+"Clé OpenAI (sk-…)": "OpenAI key (sk-…)", "Clé Google AI Studio (AIza…)": "Google AI Studio key (AIza…)", "Clé OpenCode Go": "OpenCode Go key", "Clé Mistral": "Mistral API key", "Clé de l’API": "API key",
 "Crédits ou quota insuffisants (402).": "Insufficient credits or quota (402).",
 "Accès refusé (403) : vérifie la clé et ses droits.": "Access denied (403): check the key and its permissions.",
 "Renseigne l’adresse de l’API dans les réglages.": "Enter the API address in the settings.",
